@@ -4,15 +4,9 @@
 
 <hr>
 
-<p align="center">
-  Analista de sistemas com foco em dados, formada pela UNISUAM.
-  <br>
-  Passei por uma bolsa de Cloud Data Engineering da AWS (com estágio em dados e IA na Compass UOL) e pelo bootcamp DE.LAS da QuantumBlack.
-  <br>
-  Gosto de construir pipelines que funcionam de ponta a ponta, da coleta até o dashboard, e de automatizar o que dá pra automatizar.
-  <br>
-  Hoje busco minha vaga em engenharia de dados, ciência de dados ou automação com Python. 🎅
-</p>
+<div align="center">
+  <img src="./src/about-me.svg" width="100%" alt="SELECT sobre mim">
+</div>
 
 <hr>
 
@@ -33,7 +27,7 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="30" alt="PostgreSQL logo" />
   <img width="12" />
- <img src="https://skillicons.dev/icons?i=aws" height="30" alt="AWS logo" />
+  <img src="https://skillicons.dev/icons?i=aws" height="30" alt="AWS logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachespark/apachespark-original.svg" height="30" alt="Spark logo" />
   <img width="12" />
