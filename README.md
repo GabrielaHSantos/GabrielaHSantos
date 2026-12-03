@@ -1,51 +1,53 @@
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=25&pause=1000&color=4DB8FF&center=true&vCenter=true&random=false&width=550&lines=Ol%C3%A1%2C+eu+sou+a+Gabriela+Santos!+%D8%9B%E0%BC%8A;Engenheira+de+Dados+%26+IA+%D8%9B%E0%BC%8A;Desenvolvedora+Full-Stack+%D8%9B%E0%BC%8A" alt="Typing SVG">
-  </a>
+  <img src="./src/natal-banner.svg" width="100%" alt="Luzes de Natal com neve caindo">
 </div>
 
 <hr>
 
 <p align="center">
-  Estudante de Análise e Desenvolvimento de Sistemas, com paixão por Dados, Inteligência Artificial e tecnologia. 
+  Analista de sistemas com foco em dados, formada pela UNISUAM.
   <br>
-  Minha jornada me proporcionou uma base sólida tanto no desenvolvimento de software quanto na engenharia de dados. Busco sempre aplicar meus conhecimentos para criar soluções inovadoras.
+  Passei por uma bolsa de Cloud Data Engineering da AWS (com estágio em dados e IA na Compass UOL) e pelo bootcamp DE.LAS da QuantumBlack.
+  <br>
+  Gosto de construir pipelines que funcionam de ponta a ponta, da coleta até o dashboard, e de automatizar o que dá pra automatizar.
+  <br>
+  Hoje busco minha vaga em engenharia de dados, ciência de dados ou automação com Python. 🎅
 </p>
 
 <hr>
 
-<h3 align="left">Conecte-se comigo!</h3>
+<h3 align="left">Conecte-se comigo! 🎁</h3>
 <p align="left">
   <a href="mailto:gholart12@outlook.com"><img src="https://img.shields.io/badge/-Email-4DB8FF?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="E-mail"></a>
   <a href="https://www.linkedin.com/in/gabriela-h-santos"><img src="https://img.shields.io/badge/-LinkedIn-4DB8FF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 <div align="right">
-  <img src="./src/sleepy_cat.gif" width="75" alt="Sleepy Cat Divider">
+  <img src="./src/sleepy_cat_natal.gif" width="75" alt="Sleepy Cat Divider">
 </div>
 <hr>
 
-<h3 align="left">Tech Stack</h3>
+<h3 align="left">Tech Stack 🎄</h3>
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="Python logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="30" alt="Python logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="PostgreSQL logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="30" alt="PostgreSQL logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="30" alt="AWS logo"  /> 
+ <img src="https://skillicons.dev/icons?i=aws" height="30" alt="AWS logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachespark/apachespark-original.svg" height="30" alt="Spark logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachespark/apachespark-original.svg" height="30" alt="Spark logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="JavaScript logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="30" alt="JavaScript logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="30" alt="PHP logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" height="30" alt="PHP logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="React logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height="30" alt="React logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="30" alt="Angular logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angularjs/angularjs-original.svg" height="30" alt="Angular logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="Git logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="30" alt="Git logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="Docker logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height="30" alt="Docker logo" />
 </div>
 
 <hr>
@@ -65,7 +67,7 @@
 
 <hr>
 
-### Minhas Estatísticas do GitHub
+### Minhas Estatísticas do GitHub ❄️
 <div align="center">
   <a href="https://github.com/GabrielaHSantos">
     <img height="180em" src="https://project-1tp2m.vercel.app/api/top-langs/?username=GabrielaHSantos&layout=compact&langs_count=7&theme=tokyonight"/>
